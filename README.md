@@ -99,29 +99,6 @@ Training stability was confirmed by clean `train/eval` loss curves (decreasing e
 
 ---
 
-## 🖼️ Screenshots
-
-> Place the extracted images below into a `screenshots/` folder in the repo (see mapping table at the end of this response).
-
-| | |
-|---|---|
-| **Home Page** | `screenshots/home.png` |
-| **Chatbot Page** | `screenshots/chatbot.png` |
-| **Profile Page** | `screenshots/profile.png` |
-| **Admin Dashboard** | `screenshots/admin.png` |
-| **Swagger API Docs** | `screenshots/swagger.png` |
-| **Retrieval Results (Training)** | `screenshots/eval-retrieval-train.png` |
-| **BERTScore (Retrieval)** | `screenshots/eval-bertscore-retrieval.png` |
-| **Final BERTScore & Cosine** | `screenshots/eval-final.png` |
-
-```markdown
-![Home](screenshots/home.png)
-![Chatbot](screenshots/chatbot.png)
-![Admin](screenshots/admin.png)
-```
-
----
-
 ## 🚀 Getting Started
 
 ```bash
@@ -154,27 +131,5 @@ Deep gratitude to our supervisor **Dr. Samar El-bedwehy** for her continuous gui
 
 ---
 
-### 📁 Screenshot file mapping (from your dissertation)
-
-I extracted all 89 images from `4.docx` into `/mnt/agents/output/media/`. Rename these into your repo's `screenshots/` folder:
-
-| Save as | Source file |
-|---|---|
-| `home.png` | `image14.jpeg` |
-| `chatbot.png` | `image17.jpeg` |
-| `profile.png` | `image18.jpeg` |
-| `admin.png` | `image22.jpeg` |
-| `swagger.png` | `image21.png` |
-| `workflow.png` | `image3.jpeg` |
-| `rag-stages.png` | `image13.png` |
-| `db-design.png` | `image20.jpeg` |
-| `eval-retrieval-train.png` | `image35.png` |
-| `eval-bertscore-retrieval.png` | `image36.png` |
-| `eval-cosine.png` | `image37.png` |
-| `eval-accuracy.png` | `image38.png` |
-| `eval-final.png` | `image52.png` & `image53.png` |
-| `mobile-*.png` | `image29.jpeg` – `image34.jpeg` (splash, sign-in, sign-up, home, chat, contact — verify order visually) |
-
-**Quick verification tip:** before committing, open `image29–34.jpeg` side by side with Figures 4.3.6–4.3.11 in your dissertation to label the mobile screens correctly.
 
 Want me to also prepare a matching GitHub **About/Topics** suggestion (e.g. `rag`, `hadith`, `arabic-nlp`, `qwen`, `chromadb`, `django`, `react`, `flutter`) or a shorter landing-page version of the README?
